@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AMIR MOTORS | שבוע פוסטים לדוגמה</title>
+<style>
+@font-face{font-family:"Plex";font-weight:400;font-display:swap;src:url(fonts/heebo-hebrew-400.woff2) format("woff2");unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F;}
+@font-face{font-family:"Plex";font-weight:400;font-display:swap;src:url(fonts/heebo-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F;}
+@font-face{font-family:"Plex";font-weight:800;font-display:swap;src:url(fonts/heebo-hebrew-800.woff2) format("woff2");unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F;}
+@font-face{font-family:"Plex";font-weight:800;font-display:swap;src:url(fonts/heebo-latin-800.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F;}
+/* A week of AMIR MOTORS social posts as phone-feed cards: graphite and hot orange, like the site */
+:root{--bg:#f3f2f0;--ink:#1c1b1a;--muted:#5c5a57;--line:#e4e1dc;--red:#ea580c;--dark:#1e1f22}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Plex",Arial,sans-serif;overflow-x:clip}
+header{background:#1e1f22;color:#fff}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(16px,4vw)}
+header .wrap{padding-block:28px}
+.wm{font:800 22px "Plex",Arial,sans-serif;display:inline-flex;align-items:center;gap:10px}.wm .seal{width:40px;height:40px;border-radius:12px;background:#ea580c;color:#fff;display:grid;place-items:center;font-size:22px}.wm small{display:block;font-size:13px;color:#ff9a4d;font-weight:400}
+h1{font:800 clamp(28px,4vw,44px)/1.1 "Plex",Arial,sans-serif;margin:10px 0 8px}
+header p{margin:0;color:#d9d6d2;max-width:60ch}
+.plan{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.plan a{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:5px 14px;font-size:14px}
+.plan a b{color:#ff9a4d}
+main .wrap{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:26px;padding-block:32px 60px;align-items:start}
+.post{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 10px 26px rgba(17,18,20,.07)}
+.when{display:flex;justify-content:space-between;align-items:center;background:var(--dark);color:#fff;padding:8px 14px;font-size:14px}
+.when b{font-family:"Plex",Arial,sans-serif}
+.when span{background:var(--red);color:#fff;border-radius:999px;padding:1px 10px;font-weight:700;font-size:13px}
+.ph{display:flex;align-items:center;gap:10px;padding:12px 14px}
+.av{width:38px;height:38px;border-radius:50%;background:var(--dark);color:#ff7a1a;display:grid;place-items:center;font:800 19px "Plex",Arial,sans-serif;box-shadow:0 0 0 2px #fff,0 0 0 4px #ff9a4d}
+.ph b{display:block;line-height:1.2}.ph small{color:var(--muted);font-size:13px}
+.media{position:relative;aspect-ratio:4/5;background:#ddd;overflow:hidden}
+.media img{width:100%;height:100%;object-fit:cover;display:block}
+.media.grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:2px;aspect-ratio:1/1}
+.tag{position:absolute;top:12px;right:12px;background:#ea580c;color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2);font:800 15px "Plex",Arial,sans-serif;padding:4px 12px;border-radius:6px}
+.band{position:absolute;inset:auto 0 0 0;background:linear-gradient(0deg,rgba(30,31,34,.94),rgba(30,31,34,0));color:#fff;padding:40px 16px 14px}
+.band b{display:block;font:800 22px/1.15 "Plex",Arial,sans-serif}
+.band span{font-size:14px;color:#e2e3e6}
+.band .pr{float:left;font:800 22px "Plex",Arial,sans-serif;color:#fff;background:var(--red);padding:2px 10px;border-radius:6px;margin-top:-4px}
+.cell{position:relative}.cell span{position:absolute;bottom:6px;right:6px;background:rgba(30,31,34,.85);color:#fff;font-size:12px;font-weight:700;padding:1px 8px;border-radius:4px}
+.cap{padding:12px 14px 6px;white-space:pre-line;font-size:15px}
+.cap .h{color:#1d4ed8}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 14px 14px;border-top:1px solid var(--line);margin-top:6px}
+.foot small{color:var(--muted)}
+button{font:inherit;font-weight:700;background:var(--dark);color:#fff;border:0;border-radius:8px;padding:9px 14px;cursor:pointer;min-height:40px}
+button.ok{background:#11803c}
+:focus-visible{outline:3px solid #1d4ed8;outline-offset:2px}
+footer{color:var(--muted);text-align:center;padding:0 16px 40px;font-size:14px}
+@media(max-width:600px){main .wrap{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <span class="wm"><span class="seal" aria-hidden="true">A</span><span>AMIR MOTORS<small>אמיר מוטורס · פתח תקווה</small></span></span>
+  <h1>שבוע פוסטים לדוגמה לפייסבוק ולאינסטגרם</h1>
+  <p>חמישה פוסטים מוכנים מהמלאי הנוכחי, אחד לכל יום עבודה. כל פוסט כולל תמונות, טקסט והאשטגים, ומתוזמן לשעה שבה הכי הרבה אנשים גוללים.</p>
+  <nav class="plan" aria-label="לוח השבוע">
+    <a href="#p1"><b>ראשון</b> · חשמלי כמו חדש</a><a href="#p2"><b>שני</b> · פנאי למשפחה</a><a href="#p3"><b>שלישי</b> · מתחת למחירון</a><a href="#p4"><b>רביעי</b> · רכב עבודה</a><a href="#p5"><b>חמישי</b> · מציאות עד 30 אלף</a>
+  </nav>
+</div></header>
+
+<main><div class="wrap" id="feed"></div></main>
+<footer>דוגמה שהוכנה עבור AMIR MOTORS · התמונות והפרטים מתוך המודעות ביד2</footer>
+
+<script>
+{
+const P = "https://img.yad2.co.il/Pic/";
+const TEL = "054-819-9901";
+const posts = [
+  { id:"p1", day:"ראשון", time:"19:30", type:"חשמלי כמו חדש",
+    img:P+"202611/19/1_8/o/y2_9pa_010219_20261119183041.jpeg", tag:"יד ראשונה · 30 אלף ק״מ",
+    title:"יונדאי איוניק 6 2024", sub:"Prestige · חשמלי · 228 כ״ס", price:"₪134,900",
+    cap:`⚡ רכב מנהלים חשמלי, כמו חדש – ובלי לשלם כמו על חדש.
+
+יונדאי איוניק 6 Prestige 2024, יד ראשונה פרטית, 30 אלף ק״מ.
+✅ אחריות יבואן, סוכנות ושלדה ל-60 חודשים
+✅ ספר טיפולים מלא במוסך מורשה
+✅ התחייבות בבדיקה
+
+💰 ₪134,900 · טרייד-אין ומימון עד 100%
+
+📍 פתח תקווה
+📞 ${TEL} | שלחו "איוניק" בוואטסאפ לעוד תמונות`,
+    tags:"#איוניק6 #רכבחשמלי #יונדאי #AMIRMOTORS #אמירמוטורס #פתחתקווה" },
+
+  { id:"p2", day:"שני", time:"20:00", type:"פנאי למשפחה",
+    img:P+"202607/23/1_3/o/y2_5pa_010615_20260723161708.jpeg", tag:"יד ראשונה · גג פנורמי",
+    title:"סיאט אטקה Xcellence 2019", sub:"1.4 טורבו · 150 כ״ס · ללא תאונות", price:"₪66,900",
+    cap:`👨‍👩‍👧 רכב פנאי מאובזר למשפחה, יד ראשונה.
+
+סיאט אטקה Xcellence 2019 – גג פנורמי, מפתח חכם, מובילאיי, חיישנים ומצלמות.
+יד ראשונה פרטית, ללא תאונות, שמורה ומטופלת.
+
+💰 ₪66,900 · אחריות · טרייד-אין · עד 100% מימון
+
+📞 ${TEL}`,
+    tags:"#סיאט #אטקה #רכבפנאי #רכבמשפחתי #AMIRMOTORS #פתחתקווה" },
+
+  { id:"p3", day:"שלישי", time:"13:00", type:"מתחת למחירון",
+    img:P+"202611/04/1_8/o/y2_5pa_010036_20261104131948.jpeg", tag:"מחירון 74,000 ₪",
+    title:"רנו מגאן דיזל 2021", sub:"Intense · אוטומט · לבן פנינה", price:"₪49,900",
+    cap:`💸 24 אלף ₪ מתחת למחירון.
+
+רנו מגאן Intense דיזל 2021 – מחירון 74,000 ₪, אצלנו ב-49,900 ₪.
+✅ ללא תאונות כלל, עבר ביטוחי נקי
+✅ יד ראשונה ברישיון, מטופלת ובמצב מעולה
+✅ חסכונית מאוד – דיזל
+
+💰 ₪49,900 · אחריות · מימון 100% במקום
+
+📞 ${TEL}`,
+    tags:"#רנומגאן #דיזל #מציאה #רכבמשפחתי #AMIRMOTORS #פתחתקווה" },
+
+  { id:"p4", day:"רביעי", time:"07:30", type:"רכב עבודה",
+    img:P+"202412/17/1_2/o/y2_3pa_998534_20241217154333.jpeg", tag:"ללא מע״מ",
+    title:"פיג׳ו בוקסר 2022", sub:"ארוך + גג גבוה · 2.2 דיזל · יד ראשונה", price:"₪99,000",
+    cap:`🚐 מסחרית גדולה לעבודה – בלי מע״מ.
+
+פיג׳ו בוקסר 2022, ארוך וגבוה (L3-H2), יד ראשונה.
+מטופל בחברה, רצפת אלומיניום, צמיגים חדשים.
+
+💰 ₪99,000 · ללא מע״מ · טרייד-אין על כל סוגי הרכב
+
+📞 ${TEL}`,
+    tags:"#פיג׳ובוקסר #מסחרית #רכבעבודה #ללאמעמ #AMIRMOTORS" },
+
+  { id:"p5", day:"חמישי", time:"18:00", type:"מציאות עד 30 אלף", grid:[
+      [P+"202611/26/1_8/o/y2_1pa_010904_20261126152030.jpeg","סיאט טולדו · ₪19,900"],
+      [P+"202610/13/1_8/o/y2_6pa_010575_20261013124044.jpeg","רנו קליאו · ₪22,900"],
+      [P+"202609/01/1_8/o/y2_1pa_010778_20260901080707.jpeg","שברולט ספארק · ₪24,900"],
+      [P+"202609/04/1_8/o/y2_1pa_010881_20260904094453.jpeg","סיטרואן C3 · ₪29,900"]],
+    cap:`🔑 רכב ראשון? רכב שני? 4 מציאות עד 30 אלף
+
+1️⃣ סיאט טולדו 2015, צמיגים חדשים – ₪19,900
+2️⃣ רנו קליאו 2017, טסט לשנה – ₪22,900
+3️⃣ שברולט ספארק 2018, חצי ממחיר המחירון – ₪24,900
+4️⃣ סיטרואן C3 2020, טסט לשנה – ₪29,900
+
+עם אחריות, טרייד-אין ואפשרות למימון 100%.
+📍 פתח תקווה · 📞 ${TEL}`,
+    tags:"#רכבראשון #רכבזול #מציאה #AMIRMOTORS #אמירמוטורס #פתחתקווה" }
+];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const media = p => p.grid
+  ? `<div class="media grid">${p.grid.map(g=>`<div class="cell"><img referrerpolicy="no-referrer" loading="lazy" src="${g[0]}" alt="${esc(g[1])}"><span>${esc(g[1])}</span></div>`).join("")}</div>`
+  : `<div class="media"><img referrerpolicy="no-referrer" loading="lazy" src="${p.img}" alt="${esc(p.title)}"><span class="tag">${esc(p.tag)}</span><div class="band"><span class="pr">${esc(p.price)}</span><b>${esc(p.title)}</b><span>${esc(p.sub)}</span></div></div>`;
+document.getElementById("feed").innerHTML = posts.map((p,i) => `
+  <article class="post" id="${p.id}" aria-label="פוסט ליום ${p.day}">
+    <div class="when"><b>יום ${p.day} · ${p.time}</b><span>${esc(p.type)}</span></div>
+    <div class="ph"><span class="av" aria-hidden="true">A</span><span><b>AMIR MOTORS</b><small>מתוזמן · פייסבוק + אינסטגרם</small></span></div>
+    ${media(p)}
+    <div class="cap">${esc(p.cap)}
+
+<span class="h">${esc(p.tags)}</span></div>
+    <div class="foot"><small>מוכן לפרסום</small><button type="button" data-i="${i}">העתקת הטקסט</button></div>
+  </article>`).join("");
+document.getElementById("feed").addEventListener("click", async e => {
+  const b = e.target.closest("button[data-i]"); if (!b) return;
+  const p = posts[+b.dataset.i];
+  try { await navigator.clipboard.writeText(p.cap + "\n\n" + p.tags); b.textContent = "הועתק ✓"; b.classList.add("ok"); }
+  catch (err) { b.textContent = "סמנו והעתיקו ידנית"; }
+  setTimeout(() => { b.textContent = "העתקת הטקסט"; b.classList.remove("ok"); }, 2000);
+});
+}
+</script>
+</body>
+</html>
